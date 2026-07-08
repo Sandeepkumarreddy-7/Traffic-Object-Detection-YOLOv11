@@ -1,0 +1,26 @@
+dataset/
+
+dataset/
+temp_dataset/
+temp_dataset/
+# Python
+__pycache__/
+*.pyc
+
+# Virtual environment
+venv/
+.venv/
+
+# Dataset
+archive(1).zip
+*.zip
+
+# YOLO outputs
+runs/
+outputs/
+
+# Model weights
+*.pt
+
+# OS files
+.DS_Store
